@@ -1,0 +1,103 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>AS_CITYFOOD_Cube</Database>
+    <Server>DESKTOP-7AA5D9K\SSAS_NW</Server>
+    <ConnectionString>Data Source=DESKTOP-7AA5D9K\SSAS_NW;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>T3lG3LmXQlvpHBVjgF80VL3Cl0w=03/12/2025 21:33:2503/12/2025 21:33:25</TimeStamp>
+        <ID>
+          <String>DWH CITYFOOD</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>gtxQfhvz9UY6u1CmzNicd2B5Zy0=03/12/2025 22:42:3903/12/2025 21:33:48</TimeStamp>
+        <ID>
+          <String>DWH CITYFOOD</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>LMrWpypdCHQ844Jr8SMO5hZ1Xe4=03/12/2025 21:37:3203/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Dim Cliente</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>I9EUkPKHK/wFAkGaXxJWEVxlND8=03/12/2025 21:37:3203/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Dim Direccion</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>3AL49LvPslPrCpriWE7Isrmfjg4=03/12/2025 21:37:3203/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Dim Metodo Pago</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>vh9+MPQ7yJ8o7N15P6g+FITxeKg=03/12/2025 21:37:3203/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Dim Repartidor</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>PJ6V5C4u6O1iQZSerK7T3A3JqAc=03/12/2025 21:37:3203/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Dim Restaurante</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>OSHN0ZTsp7kkbc3WiP8jZ2RcNHI=03/12/2025 21:35:2603/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Dim Tiempo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>CQB4Ti3go4dIAEz5MMRgcIZpShg=03/12/2025 22:05:4603/12/2025 21:34:25</TimeStamp>
+        <ID>
+          <String>Hecho Pedidos</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>DhrFzlfpwY8J9QYtBpz4odz3y6g=03/12/2025 22:43:1903/12/2025 21:34:24AzxxWUh/0vRw7XFFpleKPPEPS8o=03/12/2025 22:43:1903/12/2025 21:34:24</TimeStamp>
+        <ID>
+          <String>DWH CITYFOOD</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>eRA6MV6XA3WyAne1j5fxeN1gIvA=03/12/2025 21:32:3703/12/2025 21:32:36</TimeStamp>
+      <ID>
+        <String>AS_CITYFOOD_Cube</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-12-04T03:43:20.783333Z</LastDeployed>
+</DeploymentSnapshot>

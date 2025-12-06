@@ -1,0 +1,359 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="670198fd-9585-4220-b3b4-ea2471d9b8d8" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Hecho Pedidos</ID>
+  <Name>Hecho Pedidos</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2718" scrolltop="-5781" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9631" y="16563" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Hecho_Pedidos" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4154" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00003a10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Hecho_Pedidos" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2718</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-5781</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="71899f88-dc07-4af5-88ff-269f0e309d00">
+    <DataSourceViewID>DWH CITYFOOD</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="113802f8-438d-44e8-8b65-f75445acfd8a">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="2359d301-41ae-47d5-a903-11bc8b5d203e">
+      <ID>Sk Pedido</ID>
+      <Name>Sk Pedido</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="32c0db47-1fe0-40f6-a23e-5b8ecf8f615b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ac48f334-cf56-4306-8d46-b37ccd10e95e">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>sk_pedido</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="2c8dd0f7-f9aa-48e1-a3ca-9f94318ded15">
+          <AttributeID>Sk Tiempo</AttributeID>
+          <Name>Sk Tiempo</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="517c32af-8da9-417f-89e6-b3339d0d77d9">
+          <AttributeID>Sk Cliente</AttributeID>
+          <Name>Sk Cliente</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="acb900d8-b817-417c-a418-d4411df810e8">
+          <AttributeID>Sk Restaurante</AttributeID>
+          <Name>Sk Restaurante</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="768dea45-c1d5-49a6-9dc0-aee48dfc23a9">
+          <AttributeID>Sk Repartidor</AttributeID>
+          <Name>Sk Repartidor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="98d48e91-2dad-420a-8d1a-5899ebf0af31">
+          <AttributeID>Sk Direccion</AttributeID>
+          <Name>Sk Direccion</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f4628e80-b1ff-46e4-b968-7a608bf65980">
+          <AttributeID>Cantidad Pedidos</AttributeID>
+          <Name>Cantidad Pedidos</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5c2c5d40-166e-4333-9a21-2645f08d9454">
+          <AttributeID>Monto Subtotal</AttributeID>
+          <Name>Monto Subtotal</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0ccfe3e6-4076-470c-bfa8-9e6739c6b5eb">
+          <AttributeID>Monto Costo Delivery</AttributeID>
+          <Name>Monto Costo Delivery</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6b24b25d-c303-4ca6-874e-097ddca6adbe">
+          <AttributeID>Monto Descuento</AttributeID>
+          <Name>Monto Descuento</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3499a61d-0a79-4a6d-bc65-fd3df51616c1">
+          <AttributeID>Monto Total</AttributeID>
+          <Name>Monto Total</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="942e24ab-2271-4a5d-8b75-187eb73003b0">
+          <AttributeID>Minutos Demora Entrega</AttributeID>
+          <Name>Minutos Demora Entrega</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="94dd4534-b1e8-49f9-aabf-9ce9e7885ec6">
+          <AttributeID>Indicador Entregado</AttributeID>
+          <Name>Indicador Entregado</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8cf3f514-8fc0-491d-9729-500298025bfb">
+          <AttributeID>Indicador Cancelado</AttributeID>
+          <Name>Indicador Cancelado</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6f25a9e7-ff8c-4813-b247-dd6ba5ac7af4">
+      <ID>Sk Tiempo</ID>
+      <Name>Sk Tiempo</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ea87ad7a-1037-4d6e-91f2-8f4fe981ca10">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bb2333dd-6dbf-4d57-934d-13aea81b5105">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>sk_tiempo</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bc069841-0942-4676-8e91-27fbcb6ce8a4">
+      <ID>Sk Cliente</ID>
+      <Name>Sk Cliente</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b6f853a1-1436-47f0-8ec7-36f3f48c0ed4">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2d298217-831f-4e56-9b4f-5e448d34d676">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>sk_cliente</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4ab70915-10c2-4efd-82ec-d12f944a47c4">
+      <ID>Sk Restaurante</ID>
+      <Name>Sk Restaurante</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3dba522a-7f14-44b4-a397-9b87701e72de">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="69881a90-79b2-4717-8335-5a6756ac52aa">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>sk_restaurante</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="47991906-6a15-465a-bb11-d84b0fe6f0e5">
+      <ID>Sk Repartidor</ID>
+      <Name>Sk Repartidor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="57cc235a-be71-428b-ad79-df194c2baf7d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d8a83912-704c-4944-a0d2-b91f5443bd9e">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>sk_repartidor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a9c8dc53-5d12-4ba9-8e65-379b0fa35faf">
+      <ID>Sk Direccion</ID>
+      <Name>Sk Direccion</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="24d31e1b-4b38-439c-911f-ff969b397f39">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="781a6c56-2008-440d-b97b-9e77b88cdcaf">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>sk_direccion</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5b637c4f-2629-4904-a520-f240125c7605">
+      <ID>Cantidad Pedidos</ID>
+      <Name>Cantidad Pedidos</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b3780cd0-5ba9-421e-9605-e4af9999b5f0">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="36edeb65-b441-4392-847f-55bfe3bbc0f6">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>CantidadPedidos</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="631222a8-8922-4302-af95-c431cdeb31ec">
+      <ID>Monto Subtotal</ID>
+      <Name>Monto Subtotal</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="004f25ca-26e7-42f2-9753-6c7b41d4d698">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1c1f00f8-bc43-4945-a789-bd7a1b6a1a01">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>MontoSubtotal</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6c4b8710-7714-44da-8fee-d0acc701a89d">
+      <ID>Monto Costo Delivery</ID>
+      <Name>Monto Costo Delivery</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7b2d6fa3-1b52-45e1-b859-562fef7ce756">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cf56e4e3-8f96-465c-bb24-fa858ea99668">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>MontoCostoDelivery</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9234b215-0924-4118-8fb4-6103ee4258b6">
+      <ID>Monto Descuento</ID>
+      <Name>Monto Descuento</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8996d063-bb67-4192-b074-344fdc26ebe6">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="14868851-7e33-4515-97f9-60807378e95a">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>MontoDescuento</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="894dec17-a715-4b70-b7bc-2335c07f2985">
+      <ID>Monto Total</ID>
+      <Name>Monto Total</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="76c27d12-1bf5-4792-ad20-7cb0f61ce89b">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a12a2997-9998-4457-af21-20e27b1dc1a9">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>MontoTotal</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3364404e-0588-4962-9fdb-2c4878b06243">
+      <ID>Minutos Demora Entrega</ID>
+      <Name>Minutos Demora Entrega</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ccd63566-c1d6-496b-912f-8cf91dc697cc">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d6eebea1-bdf6-4869-9ab3-b5c6c38e95b6">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>MinutosDemoraEntrega</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ec817ca4-d157-45dc-8001-270d4168c121">
+      <ID>Indicador Entregado</ID>
+      <Name>Indicador Entregado</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a6c1b898-80d8-4c5f-b31b-fd4d0804bc84">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b04748e8-d181-4ef6-b54e-fa947d25ff20">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>IndicadorEntregado</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ed6b34a6-b2a7-42c3-84b3-e4d8eddabc14">
+      <ID>Indicador Cancelado</ID>
+      <Name>Indicador Cancelado</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c685fdeb-c155-48d0-b2b9-087e543e284c">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d13be50a-fe05-4470-a087-42ecb67d7f1c">
+            <TableID>dbo_Hecho_Pedidos</TableID>
+            <ColumnID>IndicadorCancelado</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

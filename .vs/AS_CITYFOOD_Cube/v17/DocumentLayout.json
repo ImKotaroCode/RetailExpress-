@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\DWH CITYFOOD.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:DWH CITYFOOD.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\DWH CITYFOOD.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:DWH CITYFOOD.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Hecho Pedidos.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Hecho Pedidos.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Tiempo.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Dim Tiempo.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Restaurante.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Dim Restaurante.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Repartidor.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Dim Repartidor.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Metodo Pago.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Dim Metodo Pago.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Direccion.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Dim Direccion.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Cliente.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CB855E55-F200-43BF-AE14-29156CD27590}|AS_CITYFOOD_Cube.dwproj|solutionrelative:Dim Cliente.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DWH CITYFOOD.cube [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\DWH CITYFOOD.cube",
+              "RelativeDocumentMoniker": "DWH CITYFOOD.cube",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\DWH CITYFOOD.cube [Dise\u00F1o]",
+              "RelativeToolTip": "DWH CITYFOOD.cube [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T03:38:31.517Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d52cee1-a15c-42fd-8d30-faacc8d1dd02}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dim Restaurante.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Restaurante.dim",
+              "RelativeDocumentMoniker": "Dim Restaurante.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Restaurante.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Restaurante.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:35:47.085Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dim Repartidor.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Repartidor.dim",
+              "RelativeDocumentMoniker": "Dim Repartidor.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Repartidor.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Repartidor.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:35:41.971Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DWH CITYFOOD.dsv [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\DWH CITYFOOD.dsv",
+              "RelativeDocumentMoniker": "DWH CITYFOOD.dsv",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\DWH CITYFOOD.dsv [Dise\u00F1o]",
+              "RelativeToolTip": "DWH CITYFOOD.dsv [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:33:51.426Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hecho Pedidos.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Hecho Pedidos.dim",
+              "RelativeDocumentMoniker": "Hecho Pedidos.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Hecho Pedidos.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Hecho Pedidos.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:35:52.434Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dim Metodo Pago.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Metodo Pago.dim",
+              "RelativeDocumentMoniker": "Dim Metodo Pago.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Metodo Pago.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Metodo Pago.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:35:38.528Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dim Direccion.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Direccion.dim",
+              "RelativeDocumentMoniker": "Dim Direccion.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Direccion.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Direccion.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:35:33.415Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Tiempo.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Tiempo.dim",
+              "RelativeDocumentMoniker": "Dim Tiempo.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Tiempo.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Tiempo.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:34:33.422Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dim Cliente.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Cliente.dim",
+              "RelativeDocumentMoniker": "Dim Cliente.dim",
+              "ToolTip": "C:\\Users\\USER\\Pictures\\TiendaVirtual\\AS_CITYFOOD_Cube\\Dim Cliente.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Cliente.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T02:35:28.094Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 103,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
